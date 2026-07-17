@@ -3,4 +3,6 @@ python
 phone
 computer
 mouse
-keyboard
+apple
+orange
+
